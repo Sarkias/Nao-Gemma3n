@@ -1,0 +1,40 @@
+# ============================================================
+#  NAO-Gemma3n — Requirements
+#  PC : Ryzen 7 7700 / RTX 4070 Ti 12 GB / 32 GB DDR5
+#  Python 3.11 | CUDA 12.x | Windows 10/11
+# ============================================================
+
+# ── PyTorch (CUDA 12.4) ─────────────────────────────────────
+# Installer MANUELLEMENT avec la commande suivante :
+# pip install torch==2.5.1+cu124 torchaudio==2.5.1+cu124 --index-url https://download.pytorch.org/whl/cu124
+# NE PAS inclure torch ici pour éviter la version CPU par défaut
+
+# ── Hugging Face ─────────────────────────────────────────────
+transformers>=4.53.0
+accelerate>=0.26.0
+huggingface_hub>=0.24.0
+
+# ── Vision encoder ───────────────────────────────────────────
+timm>=1.0.16
+
+# ── Quantification INT4/INT8 ─────────────────────────────────
+bitsandbytes>=0.43.0
+
+# ── VAD ──────────────────────────────────────────────────────
+silero-vad>=5.1.2
+
+# ── Audio / Image ────────────────────────────────────────────
+numpy>=1.24.0
+scipy>=1.11.0
+soundfile>=0.12.1
+Pillow>=10.0.0
+opencv-python>=4.8.0
+
+# ── Réseau / Communication NAO ───────────────────────────────
+# (sockets stdlib — aucune dépendance externe requise)
+
+# ── Monitoring optionnel ─────────────────────────────────────
+sounddevice>=0.4.6
+
+# ── Utilitaires ─────────────────────────────────────────────
+tqdm>=4.65.0
